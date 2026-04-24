@@ -13,7 +13,7 @@ class App(ctk.CTk):
         try:
             self.df = consultas.cargar_datos()
         except Exception as e:
-            messagebox.showerror("Error", f"Falla al cargar CSV: {e}")
+            messagebox.showerror("Error", f"No cargo el csv: {e}")
             self.destroy()
 
         self.pantalla_login()
